@@ -1,0 +1,50 @@
+{
+    "info": {
+        "name": "Delay API Automation",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Positive Test - Valid delay",
+            "request": {
+                "method": "GET",
+                "url": "https://postman-echo.com/delay/{{delayId}}"
+            },
+            "event": [
+                {
+                    "listen": "test",
+                    "script": {
+                        "exec": [
+                            "pm.test('Status code is 200', function () {",
+                            "    pm.response.to.have.status(200);",
+                            "});",
+                            "",
+                            "pm.test('Response time < 5000ms', function () {",
+                            "    pm.expect(pm.response.responseTime).to.be.below(5000);",
+                            "});"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Negative Test - Invalid delay",
+            "request": {
+                "method": "GET",
+                "url": "https://postman-echo.com/delay/{{delayId}}"
+            },
+            "event": [
+                {
+                    "listen": "test",
+                    "script": {
+                        "exec": [
+                            "pm.test('Status code is 4xx or 5xx', function () {",
+                            "    pm.expect(pm.response.code).to.be.oneOf([400,404,500]);",
+                            "});"
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

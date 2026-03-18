@@ -1,0 +1,17 @@
+{
+  "pixel6": {
+    "deviceName":      "Pixel 6 API 33",
+    "platformVersion": "13",
+    "udid":            "emulator-5554"
+  },
+  "samsungS21": {
+    "deviceName":      "Samsung Galaxy S21",
+    "platformVersion": "12",
+    "udid":            "emulator-5556"
+  },
+  "default": {
+    "deviceName":      "Android Emulator",
+    "platformVersion": "13",
+    "udid":            "emulator-5554"
+  }
+}

@@ -1,0 +1,6 @@
+Place chromedriver.exe in this folder.
+
+Steps:
+1. Check your Chrome version at: chrome://settings/help
+2. Download matching chromedriver from: https://googlechromelabs.github.io/chrome-for-testing/
+3. Extract and copy chromedriver.exe here.

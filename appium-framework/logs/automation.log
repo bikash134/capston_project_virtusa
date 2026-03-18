@@ -1,0 +1,61 @@
+2026-03-14 10:14:12 [WARN ] [TestNG-tests-2] com.mobileautomation.config.ConfigManager - Config file not found at src/test/resources/configs/config-.properties, using defaults.
+2026-03-14 10:14:12 [INFO ] [TestNG-tests-2] com.mobileautomation.config.ConfigManager - Loaded device config: src/test/resources/configs/devices.json
+2026-03-14 10:14:13 [INFO ] [TestNG-tests-2] com.mobileautomation.listeners.ExtentReportListener - ExtentReports initialised ? reports/ExtentReport.html
+2026-03-14 10:14:13 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - ExtentReports initialised ? reports/ExtentReport.html
+2026-03-14 10:14:13 [INFO ] [TestNG-tests-2] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-2 ===
+2026-03-14 10:14:16 [INFO ] [TestNG-tests-1] com.mobileautomation.utils.ExcelUtil - Loaded 5 rows from sheet 'LoginTests' in 'src/test/resources/testdata/login_data.xlsx'
+2026-03-14 10:14:16 [INFO ] [TestNG-PoolService-0] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-PoolService-0 ===
+2026-03-14 10:14:16 [INFO ] [TestNG-PoolService-2] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-PoolService-2 ===
+2026-03-14 10:14:16 [INFO ] [TestNG-PoolService-3] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-PoolService-3 ===
+2026-03-14 10:14:16 [INFO ] [TestNG-PoolService-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-PoolService-1 ===
+2026-03-14 10:14:16 [INFO ] [TestNG-PoolService-4] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-PoolService-4 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-2] com.mobileautomation.listeners.ExtentReportListener - Test started: testNavigateToRegister
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testLoginDataDriven
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-2] com.mobileautomation.listeners.ExtentReportListener - Test started: testLoginDataDriven
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-4] com.mobileautomation.listeners.ExtentReportListener - Test started: testLoginDataDriven
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-3] com.mobileautomation.listeners.ExtentReportListener - Test started: testLoginDataDriven
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-0] com.mobileautomation.listeners.ExtentReportListener - Test started: testLoginDataDriven
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-0] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-PoolService-0 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-2] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-2 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-3] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-PoolService-3 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-4] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-PoolService-4 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-2] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-2 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-2] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-PoolService-2 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-PoolService-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-PoolService-1 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-2] com.mobileautomation.listeners.ExtentReportListener - Test started: testSuccessfulLogin
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-2] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-2 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-2] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-2 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testLoginWithEmptyFields
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:18 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-2] com.mobileautomation.listeners.ExtentReportListener - Test started: testHomePageElementsVisible
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testLoginWithInvalidCredentials
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-2] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-2 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-2] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-2 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-2] com.mobileautomation.listeners.ExtentReportListener - Test started: testLogout
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-2] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-2 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testNavigateToRegister
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testSuccessfulLogin
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testHomePageElementsVisible
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:19 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testLogout
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testNavigateToProducts
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testAddProductToCart
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:20 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Setting up driver | Device:  | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:21 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Test started: testProductsListNotEmpty
+2026-03-14 10:14:21 [INFO ] [TestNG-tests-1] com.mobileautomation.base.BaseTest - === Driver quit | Thread: TestNG-tests-1 ===
+2026-03-14 10:14:23 [INFO ] [TestNG-tests-2] com.mobileautomation.listeners.ExtentReportListener - Extent report flushed.
+2026-03-14 10:14:23 [INFO ] [TestNG-tests-1] com.mobileautomation.listeners.ExtentReportListener - Extent report flushed.

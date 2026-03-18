@@ -1,0 +1,5 @@
+base\BaseTest.class
+pages\InventoryPage.class
+tests\LoginTest.class
+pages\LoginPage.class
+utils\GenericFunctions.class

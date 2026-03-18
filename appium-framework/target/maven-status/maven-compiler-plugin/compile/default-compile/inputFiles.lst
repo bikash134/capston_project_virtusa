@@ -1,0 +1,15 @@
+D:\appium-framework\src\main\java\com\mobileautomation\base\BasePage.java
+D:\appium-framework\src\main\java\com\mobileautomation\base\BaseTest.java
+D:\appium-framework\src\main\java\com\mobileautomation\base\DriverManager.java
+D:\appium-framework\src\main\java\com\mobileautomation\config\ConfigManager.java
+D:\appium-framework\src\main\java\com\mobileautomation\listeners\ExtentReportListener.java
+D:\appium-framework\src\main\java\com\mobileautomation\pages\CartPage.java
+D:\appium-framework\src\main\java\com\mobileautomation\pages\CheckoutPage.java
+D:\appium-framework\src\main\java\com\mobileautomation\pages\HomePage.java
+D:\appium-framework\src\main\java\com\mobileautomation\pages\LoginPage.java
+D:\appium-framework\src\main\java\com\mobileautomation\pages\ProductDetailsPage.java
+D:\appium-framework\src\main\java\com\mobileautomation\pages\ProductsPage.java
+D:\appium-framework\src\main\java\com\mobileautomation\pages\ProfilePage.java
+D:\appium-framework\src\main\java\com\mobileautomation\pages\RegisterPage.java
+D:\appium-framework\src\main\java\com\mobileautomation\utils\ExcelUtil.java
+D:\appium-framework\src\main\java\com\mobileautomation\utils\ScreenshotUtil.java

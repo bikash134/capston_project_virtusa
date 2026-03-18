@@ -1,0 +1,97 @@
+// US_06 – Jenkins CI/CD Pipeline
+pipeline {
+    agent any
+
+    environment {
+        JAVA_HOME        = '/usr/lib/jvm/java-11-openjdk'
+        MAVEN_HOME       = '/opt/maven'
+        ANDROID_HOME     = '/opt/android-sdk'
+        APPIUM_SERVER    = 'http://127.0.0.1:4723'
+        PATH             = "${JAVA_HOME}/bin:${MAVEN_HOME}/bin:${ANDROID_HOME}/platform-tools:${PATH}"
+    }
+
+    parameters {
+        choice(name: 'ENV',        choices: ['dev', 'ci'],               description: 'Target environment')
+        choice(name: 'SUITE',      choices: ['smoke', 'parallel', 'all'], description: 'TestNG suite to run')
+        string(name: 'DEVICE',     defaultValue: 'pixel6',               description: 'Target device key from devices.json')
+        string(name: 'APPIUM_URL', defaultValue: 'http://127.0.0.1:4723', description: 'Appium server URL')
+    }
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                checkout scm
+                echo "Branch: ${env.GIT_BRANCH} | Commit: ${env.GIT_COMMIT}"
+            }
+        }
+
+        stage('Validate Environment') {
+            steps {
+                sh 'java -version'
+                sh 'mvn -version'
+                sh 'adb version'
+                sh 'adb devices'
+            }
+        }
+
+        stage('Start Appium Server') {
+            steps {
+                sh '''
+                    pkill -f appium || true
+                    nohup appium --address 127.0.0.1 --port 4723 \
+                        --log logs/appium.log --log-level info &
+                    sleep 5
+                    echo "Appium server started"
+                '''
+            }
+        }
+
+        stage('Build') {
+            steps {
+                sh 'mvn clean compile -q'
+            }
+        }
+
+        stage('Run Tests') {
+            steps {
+                script {
+                    def suiteFile = params.SUITE == 'smoke'    ? 'testng-smoke.xml'    :
+                                    params.SUITE == 'parallel' ? 'testng-parallel.xml' :
+                                                                 'testng-parallel.xml'
+                    sh """
+                        mvn test \
+                          -Denv=${params.ENV} \
+                          -DdeviceName=${params.DEVICE} \
+                          -Dappium.server.url=${params.APPIUM_URL} \
+                          -Dsurefire.suiteXmlFiles=src/test/resources/configs/${suiteFile} \
+                          -Dmaven.test.failure.ignore=true
+                    """
+                }
+            }
+        }
+
+        stage('Publish Reports') {
+            steps {
+                publishHTML(target: [
+                    allowMissing:          false,
+                    alwaysLinkToLastBuild: true,
+                    keepAll:               true,
+                    reportDir:             'reports',
+                    reportFiles:           '*.html',
+                    reportName:            'Extent Automation Report'
+                ])
+                junit testResults: 'target/surefire-reports/*.xml', allowEmptyResults: true
+            }
+        }
+    }
+
+    post {
+        always {
+            sh 'pkill -f appium || true'
+            archiveArtifacts artifacts: 'reports/**,logs/**', allowEmptyArchive: true
+        }
+        success { echo "✅ All tests passed!" }
+        failure { echo "❌ Tests failed. Check Extent Report and logs." }
+    }
+}
